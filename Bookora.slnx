@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Bookora.API/Bookora.API.csproj" />
+  <Project Path="Bookora.Application/Bookora.Application.csproj" />
+  <Project Path="Bookora.Domain/Bookora.Domain.csproj" />
+  <Project Path="Bookora.Infastructure/Bookora.Infrastructure.csproj" />
+  <Project Path="Bookora.Shared/Bookora.Shared.csproj" />
+</Solution>
